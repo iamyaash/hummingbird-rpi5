@@ -1,6 +1,6 @@
 # Pinned base image. Bump the date tag and digest together.
 # The base's Fedora kernel is the one that boots, so a bump also means rebuilding vcio.ko.
-ARG BASE_IMAGE=quay.io/hummingbird-community/os-minimal:20261113@sha256:a98c8cf505b1fdde497fa78af26c2d7439f97071cc79cb4e35fc104d6bda4a79
+ARG BASE_IMAGE=quay.io/hummingbird-community/os-minimal:20261207@sha256:1ac62c7bb923d4ac5893d4febababdf2e2027d8c8208bb97f566c865f93c61d9
 
 # Only used to build vcio.ko and unpack the kernel. Nothing from it ships.
 ARG BUILDER_IMAGE=registry.fedoraproject.org/fedora:44
